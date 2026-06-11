@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">CineTrack</string>
+    <string name="home_title">Descobrir</string>
+    <string name="watchlist_title">Minha Lista</string>
+    <string name="search_title">Buscar</string>
+    <string name="login_title">Entrar</string>
+    <string name="login_email">Email</string>
+    <string name="login_password">Senha</string>
+    <string name="login_button">Entrar</string>
+    <string name="login_google">Entrar com Google</string>
+    <string name="logout">Sair</string>
+    <string name="add_to_watchlist">Adicionar à lista</string>
+    <string name="remove_from_watchlist">Remover da lista</string>
+    <string name="rating">Avaliação</string>
+    <string name="overview">Sinopse</string>
+    <string name="release_date">Lançamento</string>
+    <string name="offline_message">Você está offline. Exibindo dados salvos.</string>
+    <string name="error_network">Erro de conexão. Verifique sua internet.</string>
+    <string name="error_generic">Algo deu errado. Tente novamente.</string>
+    <string name="retry">Tentar novamente</string>
+</resources>

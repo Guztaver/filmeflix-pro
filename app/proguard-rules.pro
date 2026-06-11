@@ -1,0 +1,4 @@
+-keepattributes *Annotation*
+-keep class com.filmeflix.pro.data.remote.dto.** { *; }
+-keep class com.filmeflix.pro.data.local.entity.** { *; }
+-dontwarn javax.annotation.**
